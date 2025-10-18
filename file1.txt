@@ -1,1 +1,2 @@
-Hello World! NO No NO
+Hello World! NO No NOВнесены изменения для stach
+Первое изменение для патча
